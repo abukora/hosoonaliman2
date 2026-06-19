@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حصون الإيمان - الدورة الصيفية الإسلامية</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="#home">
+      <span class="brand-icon"><i class="fas fa-shield-halved"></i></span>
+      <span class="brand-text">حصون الإيمان</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#why">عن الدورة</a></li>
+        <li class="nav-item"><a class="nav-link" href="#curriculum">محتويات الدورة</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">الأسئلة الشائعة</a></li>
+        <li class="nav-item"><a class="nav-link" href="#footer">تواصل معنا</a></li>
+      </ul>
+      <div class="d-flex">
+        <button class="btn btn-gold" data-bs-toggle="modal" data-bs-target="#registerModal">
+          <i class="fas fa-pen-to-square me-2"></i>سجل الآن
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section d-flex align-items-center">
+  <div class="hero-overlay"></div>
+  <div class="hero-bg-pattern"></div>
+  <div class="container hero-content text-center text-white position-relative">
+    <div class="hero-badge mb-3 fade-in-up" style="animation-delay:0.1s">
+      <span><i class="fas fa-star text-gold"></i> دورة صيفية إسلامية متخصصة <i class="fas fa-star text-gold"></i></span>
+    </div>
+    <h1 class="hero-title fade-in-up" style="animation-delay:0.2s">دورة حصون الإيمان الصيفية</h1>
+    <p class="hero-subtitle fade-in-up" style="animation-delay:0.35s">
+      منهج متكامل لبناء شخصية ابنك المسلمة<br>
+      عقيدةً، فقهاً، سيرةً، أخلاقاً، ومهارات حياتية
+    </p>
+    <div class="hero-meta fade-in-up" style="animation-delay:0.5s">
+      <span><i class="fas fa-users"></i> للفئة العمرية 9-15 سنة</span>
+      <span><i class="fas fa-calendar-days"></i> 45 يوماً فقط</span>
+      <span><i class="fas fa-laptop"></i> عن بُعد</span>
+    </div>
+    <div class="countdown-wrap fade-in-up" style="animation-delay:0.6s">
+      <p class="countdown-label">ينطلق الموسم بعد:</p>
+      <div class="countdown" id="countdown">
+        <div class="countdown-block"><span id="cdays">00</span><small>يوم</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-block"><span id="chours">00</span><small>ساعة</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-block"><span id="cmins">00</span><small>دقيقة</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-block"><span id="csecs">00</span><small>ثانية</small></div>
+      </div>
+    </div>
+    <div class="hero-btns fade-in-up" style="animation-delay:0.75s">
+      <button class="btn btn-gold btn-lg px-4" data-bs-toggle="modal" data-bs-target="#registerModal">
+        <i class="fas fa-pen-to-square me-2"></i>سجل ابنك الآن
+      </button>
+      <a href="#curriculum" class="btn btn-outline-gold btn-lg px-4">
+        <i class="fas fa-play-circle me-2"></i>شاهد الفيديو التعريفي
+      </a>
+    </div>
+  </div>
+  <a href="#why" class="hero-scroll-down">
+    <i class="fas fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- WHY -->
+<section id="why" class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center scroll-reveal">
+      <span class="section-eyebrow">لماذا نحن؟</span>
+      <h2 class="section-title dark">لماذا دورة حصون الإيمان؟</h2>
+      <div class="title-divider mx-auto"></div>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.1s">
+        <div class="why-card text-center h-100">
+          <div class="why-icon shield"><i class="fas fa-shield-halved"></i></div>
+          <h4>تحصين عقدي وفكري</h4>
+          <p>نبني جيلاً واعياً محصناً ضد الشبهات والأفكار الهدامة التي تستهدف عقول أبنائنا في زمن الانفتاح.</p>
+        </div>
+      </div>
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.2s">
+        <div class="why-card text-center h-100">
+          <div class="why-icon heart"><i class="fas fa-heart-pulse"></i></div>
+          <h4>تربية نفسية متوازنة</h4>
+          <p>بناء الثقة بالنفس، ضبط المشاعر، والقدرة على مواجهة التحديات من منطلق إيماني راسخ.</p>
+        </div>
+      </div>
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.3s">
+        <div class="why-card text-center h-100">
+          <div class="why-icon star"><i class="fas fa-star"></i></div>
+          <h4>مهارات حياتية</h4>
+          <p>إدارة الوقت، حل المشكلات، التخطيط للمستقبل — مهارات تجعل ابنك مميزاً في مجتمعه ودينه.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section id="curriculum" class="section-pad bg-white">
+  <div class="container">
+    <div class="section-header text-center scroll-reveal">
+      <span class="section-eyebrow">المنهج الدراسي</span>
+      <h2 class="section-title dark">محتويات الدورة — 10 كراسات</h2>
+      <div class="title-divider mx-auto"></div>
+      <p class="section-desc">كل كراسة وحدة متكاملة تُغني عقل ابنك وروحه وشخصيته</p>
+    </div>
+    <div class="row g-3 mt-2">
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.05s">
+        <div class="curr-card h-100"><div class="curr-num">١</div><div class="curr-emoji">📖</div><h6>أركان الإيمان</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.1s">
+        <div class="curr-card h-100"><div class="curr-num">٢</div><div class="curr-emoji">🕌</div><h6>النور المبين</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.15s">
+        <div class="curr-card h-100"><div class="curr-num">٣</div><div class="curr-emoji">❤️</div><h6>مع الحبيب ﷺ</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.2s">
+        <div class="curr-card h-100"><div class="curr-num">٤</div><div class="curr-emoji">🧠</div><h6>أصول الفهم السديد</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.25s">
+        <div class="curr-card h-100"><div class="curr-num">٥</div><div class="curr-emoji">🌹</div><h6>هذه أخلاقي</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.3s">
+        <div class="curr-card h-100"><div class="curr-num">٦</div><div class="curr-emoji">🛡️</div><h6>شبهات وردود</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.35s">
+        <div class="curr-card h-100"><div class="curr-num">٧</div><div class="curr-emoji">📱</div><h6>أنا رقمي</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.4s">
+        <div class="curr-card h-100"><div class="curr-num">٨</div><div class="curr-emoji">💪</div><h6>أنا أقوى</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.45s">
+        <div class="curr-card h-100"><div class="curr-num">٩</div><div class="curr-emoji">🍏</div><h6>حياة صحية</h6></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3 scroll-reveal" style="transition-delay:0.5s">
+        <div class="curr-card h-100"><div class="curr-num">١٠</div><div class="curr-emoji">🚀</div><h6>أنا في الحياة</h6></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUTCOME -->
+<section id="outcome" class="section-pad outcome-section">
+  <div class="container">
+    <div class="section-header text-center scroll-reveal">
+      <h2 class="section-title gold">بعد 45 يوماً فقط.. ابنك سيكون:</h2>
+      <div class="title-divider gold-divider mx-auto"></div>
+    </div>
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-8">
+        <ul class="outcome-list">
+          <li class="scroll-reveal" style="transition-delay:0.1s">
+            <span class="outcome-check"><i class="fas fa-check"></i></span>
+            <span>محصناً فكرياً ضد الشبهات والحملات المضللة</span>
+          </li>
+          <li class="scroll-reveal" style="transition-delay:0.2s">
+            <span class="outcome-check"><i class="fas fa-check"></i></span>
+            <span>متقناً للعبادات الأساسية بخشوع وفهم عميق</span>
+          </li>
+          <li class="scroll-reveal" style="transition-delay:0.3s">
+            <span class="outcome-check"><i class="fas fa-check"></i></span>
+            <span>متأسياً بالنبي ﷺ في أخلاقه وعلاقاته ومعاملاته</span>
+          </li>
+          <li class="scroll-reveal" style="transition-delay:0.4s">
+            <span class="outcome-check"><i class="fas fa-check"></i></span>
+            <span>واعياً صحياً ورقمياً في عصر التحديات المتجددة</span>
+          </li>
+          <li class="scroll-reveal" style="transition-delay:0.5s">
+            <span class="outcome-check"><i class="fas fa-check"></i></span>
+            <span>واثقاً بنفسه، قادراً على حل مشكلاته بفكر إسلامي ناضج</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center scroll-reveal">
+      <span class="section-eyebrow">طريقة العمل</span>
+      <h2 class="section-title dark">كيف تعمل الدورة؟</h2>
+      <div class="title-divider mx-auto"></div>
+    </div>
+    <div class="row g-4 mt-2 justify-content-center">
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.1s">
+        <div class="step-card text-center">
+          <div class="step-number">١</div>
+          <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+          <h5>سجل ابنك الآن</h5>
+          <p>املأ استمارة التسجيل السريعة، ويصلك تأكيد الالتحاق فوراً على واتساب.</p>
+        </div>
+      </div>
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.2s">
+        <div class="step-card text-center">
+          <div class="step-number">٢</div>
+          <div class="step-icon"><i class="fas fa-display"></i></div>
+          <h5>احضر الحصص</h5>
+          <p>حصص تفاعلية مباشرة عبر منصتنا السهلة، يومياً بجدول منتظم وممتع.</p>
+        </div>
+      </div>
+      <div class="col-md-4 scroll-reveal" style="transition-delay:0.3s">
+        <div class="step-card text-center">
+          <div class="step-number">٣</div>
+          <div class="step-icon"><i class="fas fa-certificate"></i></div>
+          <h5>احصل على الشهادة</h5>
+          <p>شهادة تقدير معتمدة في نهاية الدورة، تُتوَّج جهوده وتُثبت إنجازه.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section id="requirements" class="section-pad bg-white">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-md-6 scroll-reveal">
+        <span class="section-eyebrow">الشروط</span>
+        <h2 class="section-title dark">شروط الالتحاق</h2>
+        <div class="title-divider"></div>
+        <ul class="req-list mt-4">
+          <li><i class="fas fa-check-circle text-green"></i> العمر من 9 إلى 15 سنة</li>
+          <li><i class="fas fa-check-circle text-green"></i> إجادة القراءة والكتابة بالعربية</li>
+          <li><i class="fas fa-check-circle text-green"></i> جهاز ذكي واتصال إنترنت جيد</li>
+          <li><i class="fas fa-check-circle text-green"></i> موافقة ولي الأمر والالتزام بالمواعيد</li>
+        </ul>
+      </div>
+      <div class="col-md-6 scroll-reveal" style="transition-delay:0.2s">
+        <div class="req-visual">
+          <div class="req-badge">
+            <i class="fas fa-shield-halved req-badge-icon"></i>
+            <span class="req-badge-days">45 يوماً</span>
+            <small>من التميز والبناء</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center scroll-reveal">
+      <span class="section-eyebrow">استفسارات</span>
+      <h2 class="section-title dark">أسئلة شائعة</h2>
+      <div class="title-divider mx-auto"></div>
+    </div>
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-8 scroll-reveal">
+        <div class="accordion custom-accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <i class="fas fa-circle-question ms-3 text-gold"></i>هل الدورة مجانية؟
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">الدورة برسوم رمزية بسيطة تُغطي تكاليف إنتاج المواد التعليمية والكراسات المتخصصة. الهدف وصول الفائدة، لا الربح.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <i class="fas fa-circle-question ms-3 text-gold"></i>متى تبدأ الدورة؟
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">تبدأ الدورة في أول يوم من شهر ذي القعدة إن شاء الله، وستصلك رسالة تأكيد قبل الانطلاق بأسبوع.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <i class="fas fa-circle-question ms-3 text-gold"></i>هل يمكن للبنات الانضمام؟
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">نعم بكل تأكيد، لدينا مجموعات منفصلة للبنين وللبنات مع مشرفات متخصصات لضمان بيئة آمنة ومثمرة.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                <i class="fas fa-circle-question ms-3 text-gold"></i>كيف أحصل على الكراسات؟
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">ستصلك الكراسات بصيغة PDF عبر البريد الإلكتروني أو مجموعة واتساب فور بداية كل وحدة دراسية.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                <i class="fas fa-circle-question ms-3 text-gold"></i>ماذا لو فاتتني حصة؟
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">جميع الحصص تُسجَّل وترفع في نفس اليوم، يمكنك مشاهدتها في أي وقت مناسب خلال الأسبوع.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section-pad cta-section text-center">
+  <div class="container scroll-reveal">
+    <div class="cta-inner">
+      <div class="cta-badge mb-3"><i class="fas fa-fire"></i> المقاعد تنتهي قريباً!</div>
+      <h2 class="cta-title">المقاعد محدودة جداً!</h2>
+      <p class="cta-text">بادر الآن وسجل ابنك قبل اكتمال العدد.<br>استثمر في أغلى ما تملك — أبناؤك.</p>
+      <button class="btn btn-dark-gold btn-lg px-5 py-3" data-bs-toggle="modal" data-bs-target="#registerModal">
+        <i class="fas fa-pen-to-square me-2"></i>سجل الآن مجاناً
+      </button>
+      <div class="cta-whatsapp mt-3">
+        <i class="fab fa-whatsapp"></i> للاستفسار عبر واتساب: <strong>............</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer" class="footer-section">
+  <div class="container">
+    <div class="row g-4 py-5">
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <span class="brand-icon"><i class="fas fa-shield-halved"></i></span>
+          <span class="brand-text">حصون الإيمان</span>
+        </div>
+        <p class="footer-desc mt-3">دورة صيفية إسلامية متخصصة تُعنى ببناء الشخصية المسلمة المتكاملة لأبنائنا من سن 9 إلى 15 عاماً.</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">روابط سريعة</h6>
+        <ul class="footer-links">
+          <li><a href="#home"><i class="fas fa-chevron-left ms-2"></i>الرئيسية</a></li>
+          <li><a href="#why"><i class="fas fa-chevron-left ms-2"></i>عن الدورة</a></li>
+          <li><a href="#curriculum"><i class="fas fa-chevron-left ms-2"></i>محتويات الدورة</a></li>
+          <li><a href="#faq"><i class="fas fa-chevron-left ms-2"></i>الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">تواصل معنا</h6>
+        <div class="social-icons">
+          <a href="#" class="social-icon whatsapp" title="واتساب"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-icon telegram" title="تليجرام"><i class="fab fa-telegram"></i></a>
+          <a href="#" class="social-icon email" title="البريد الإلكتروني"><i class="fas fa-envelope"></i></a>
+        </div>
+        <div class="footer-contact mt-3">
+          <p><i class="fab fa-whatsapp me-2 text-gold"></i> واتساب: ............</p>
+          <p><i class="fas fa-envelope me-2 text-gold"></i> info@husoon-aliman.com</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 حصون الإيمان. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" class="back-to-top" title="العودة للأعلى">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- REGISTER MODAL -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content custom-modal">
+      <div class="modal-header">
+        <h5 class="modal-title" id="registerModalLabel">
+          <i class="fas fa-pen-to-square me-2 text-gold"></i>استمارة التسجيل
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div id="formSuccess" class="alert alert-success d-none text-center" role="alert">
+          <i class="fas fa-circle-check fs-3 d-block mb-2"></i>
+          تم التسجيل بنجاح! سنتواصل معك قريباً إن شاء الله.
+        </div>
+        <div id="registerForm">
+          <div class="mb-3">
+            <label class="form-label">اسم الطالب <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="studentName" placeholder="أدخل اسم الطالب كاملاً" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">عمر الطالب <span class="text-danger">*</span></label>
+            <select class="form-select" id="studentAge">
+              <option value="">اختر العمر</option>
+              <option>9 سنوات</option><option>10 سنوات</option><option>11 سنة</option>
+              <option>12 سنة</option><option>13 سنة</option><option>14 سنة</option><option>15 سنة</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">اسم ولي الأمر <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="parentName" placeholder="أدخل اسم ولي الأمر" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">رقم الجوال (واتساب) <span class="text-danger">*</span></label>
+            <input type="tel" class="form-control" id="phone" placeholder="05xxxxxxxx" dir="ltr" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">البريد الإلكتروني</label>
+            <input type="email" class="form-control" id="email" placeholder="example@email.com" dir="ltr" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">الطالب:</label>
+            <div class="d-flex gap-3">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" id="boy" value="ذكر" checked />
+                <label class="form-check-label" for="boy">ذكر</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" id="girl" value="أنثى" />
+                <label class="form-check-label" for="girl">أنثى</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer" id="formFooter">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+        <button type="button" class="btn btn-gold" id="submitForm">
+          <i class="fas fa-paper-plane me-2"></i>أرسل التسجيل
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
